@@ -1,0 +1,6 @@
+# Deployment configuration for demo.unsilenced.de
+# This file initializes the demo repository
+
+name: demo
+domain: demo.unsilenced.de
+source: main
